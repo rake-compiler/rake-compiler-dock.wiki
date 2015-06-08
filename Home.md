@@ -1,4 +1,4 @@
-# Projects which use rake-compiler-dock
+## Projects which use rake-compiler-dock
 
 The following list aims to include the gems that are using rake-compiler-dock to provide Windows cross-platform packages.
 
