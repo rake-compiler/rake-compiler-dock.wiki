@@ -6,5 +6,6 @@ It also serves to me (the rake-compiler-dock developer) to try not break the use
 
 Thank you!
 
-* https://github.com/larskanis/libusb
-* https://github.com/larskanis/fxruby
+* [libusb](https://github.com/larskanis/libusb)
+* [fxruby](https://github.com/larskanis/fxruby)
+* [pg](https://github.com/ged/ruby-pg)
