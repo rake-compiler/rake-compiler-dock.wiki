@@ -1,4 +1,4 @@
-The following list aims to include the gems that are using rake-compiler-dock to provide Windows cross-platform packages.
+The following list aims to include the gems that are using rake-compiler-dock to provide Windows binary packages.
 
 Please include your project name and URL so people can peek at those and learn from different rake-compiler-dock usages and scenarios.
 
