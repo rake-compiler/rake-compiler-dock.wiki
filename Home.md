@@ -1,1 +1,1 @@
-* [[Projects using rake-compiler]]
+* [[Projects using rake-compiler-dock]]
