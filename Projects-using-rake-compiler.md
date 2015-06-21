@@ -9,3 +9,4 @@ Thank you!
 * [libusb](https://github.com/larskanis/libusb)
 * [fxruby](https://github.com/larskanis/fxruby)
 * [pg](https://github.com/ged/ruby-pg)
+* [opengl](https://github.com/larskanis/opengl)
