@@ -10,3 +10,5 @@ Thank you!
 * [fxruby](https://github.com/larskanis/fxruby)
 * [pg](https://github.com/ged/ruby-pg)
 * [opengl](https://github.com/larskanis/opengl)
+* [glut](https://github.com/larskanis/glut)
+* [glu](https://github.com/larskanis/glu)
