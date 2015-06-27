@@ -6,10 +6,11 @@ It also serves to me (the rake-compiler-dock developer) to try not break the use
 
 Thank you!
 
+* [ffi](https://github.com/ffi/ffi)
 * [fxruby](https://github.com/larskanis/fxruby)
 * [glu](https://github.com/larskanis/glu)
 * [glut](https://github.com/larskanis/glut)
 * [libusb](https://github.com/larskanis/libusb)
 * [opengl](https://github.com/larskanis/opengl)
-* [pg](https://github.com/ged/ruby-pg)
+* [pg](https://github.com/ged/ruby-pg) (with signed gems)
 * [pkcs11](https://github.com/larskanis/pkcs11)
