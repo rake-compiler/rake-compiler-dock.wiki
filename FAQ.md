@@ -1,9 +1,14 @@
-This is a list of issues and answers found to the use of rake-compiler-dock. You're welcome to add your own questions, when you've found suitable answers.
+This is a list of questions and answers to rake-compiler-dock. You're welcome to add your own questions, when you've found suitable answers.
+
 
 # rake-compiler-dock related
 
+#### Q: Why on hell should I use a Virtual Machine running Linux to build Windows gems?
+A: For gem authors primary working on OS-X or Linux, this allows to build ready-to-run binary gems for Windows in a standardized way, without digging too much into development on Windows.
+
 #### Q: How can I build signed gems?
 A: Copy certificate and key into the container through the current working directory. Here is an example: https://github.com/ged/ruby-pg/blob/master/Rakefile.cross#L287
+
 
 # boot2docker related
 
@@ -18,5 +23,6 @@ A: `boot2docker init` creates a VM in Virtualbox. Try to start the VM within the
 
 #### Q: The boot2docker VM is started within the VirtualBox GUI, but `boot2docker start` still fails.
 A: It could disturb boot2docker, if there are some ancient versions of MSYS tools are in the search path. Try  `boot2docker start -v` to get some debug information what fails.
+
 
 # Docker related
