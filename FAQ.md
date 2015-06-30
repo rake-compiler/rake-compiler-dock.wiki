@@ -1,3 +1,8 @@
+# rake-compiler-dock
+
+#### Q: How can I build signed gems?
+A: Copy certificate and key into the container through the current working directory. Here is an example: https://github.com/ged/ruby-pg/blob/master/Rakefile.cross#L287
+
 # boot2docker related
 
 #### Q: `docker version` complains about "certificate is valid for 127.0.0.1, 10.0.2.15, not 192.168.59.107"
@@ -12,3 +17,4 @@ A: `boot2docker init` creates a VM in Virtualbox. Try to start the VM within the
 #### Q: The boot2docker VM is started within the VirtualBox GUI, but `boot2docker start` still fails.
 A: It could disturb boot2docker, if there are some ancient versions of MSYS tools are in the search path. Try  `boot2docker start -v` to get some debug information what fails.
 
+# Docker related
