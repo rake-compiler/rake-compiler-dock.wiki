@@ -4,7 +4,7 @@ This is a list of questions and answers to rake-compiler-dock. You're welcome to
 # rake-compiler-dock related
 
 #### Q: Why on hell should I use a Virtual Machine running Linux to build Windows gems?
-A: For gem authors primary working on OS-X or Linux, this allows to build ready-to-run binary gems for Windows in a standardized way, without digging too much into development on Windows.
+A: For gem authors primary working on OS-X or Linux, this allows to build ready-to-run binary gems for Windows in a standardized way, without digging too much into development on Windows. It is also often less fragile to deliver binary gems, because the Windows build environment is not as much standardized as on Linux.
 
 #### Q: How can I build signed gems?
 A: Copy certificate and key into the container through the current working directory. Here is an example: https://github.com/ged/ruby-pg/blob/master/Rakefile.cross#L287
