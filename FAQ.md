@@ -1,3 +1,5 @@
+This is a list of issues and answers found to the use of rake-compiler-dock. You're welcome to add your own questions, when you've found suitable answers.
+
 # rake-compiler-dock related
 
 #### Q: How can I build signed gems?
