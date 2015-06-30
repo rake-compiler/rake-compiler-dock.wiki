@@ -1,4 +1,4 @@
-# rake-compiler-dock
+# rake-compiler-dock related
 
 #### Q: How can I build signed gems?
 A: Copy certificate and key into the container through the current working directory. Here is an example: https://github.com/ged/ruby-pg/blob/master/Rakefile.cross#L287
