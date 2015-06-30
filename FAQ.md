@@ -16,7 +16,7 @@ A: Copy certificate and key into the container through the current working direc
 A: This is probably due to a bug in boot2docker-1.7.0 . Use one of the fixes in [#issue-824](https://github.com/boot2docker/boot2docker/issues/824#issuecomment-114173742) .
 
 #### Q: `rake-compiler-dock ls -l` shows an empty directory, but it isn't on the host
-A: rake-compiler-dock can only mount local drives - network drives can not be used.
+A: rake-compiler-dock can only mount local drives - network drives can not be used as working directory.
 
 #### Q: rake-compiler-dock fails on `boot2docker start` and `boot2docker delete` doesn't help.
 A: `boot2docker init` creates a VM in Virtualbox. Try to start the VM within the VirtualBox GUI. This can give an indication, why the VM can not be started.
