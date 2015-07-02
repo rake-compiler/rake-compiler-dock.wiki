@@ -9,6 +9,8 @@ A: For gem authors primary working on OS-X or Linux, this allows to build ready-
 #### Q: How can I build signed gems?
 A: Copy certificate and key into the container through the current working directory. Here is an example: https://github.com/ged/ruby-pg/blob/master/Rakefile.cross#L287
 
+#### Q: How can I use rake-compiler-dock behind a corporate firewall?
+A: rake-compiler-dock respects ftp_proxy, http_proxy and https_proxy variables, so that downloads in build scripts usually work. But make sure you're using IP addresses instead of host names, unless the proxy is publicly available to the internet. Use Google search in regards to the proxy configuration of docker or boot2docker (to download the image).
 
 # boot2docker related
 
