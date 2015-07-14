@@ -6,6 +6,7 @@ It also serves to me (the rake-compiler-dock developer) to try not break the use
 
 Thank you!
 
+* [concurrent-ruby](https://github.com/ruby-concurrency/concurrent-ruby)
 * [ffi](https://github.com/ffi/ffi)
 * [fxruby](https://github.com/larskanis/fxruby)
 * [glu](https://github.com/larskanis/glu)
