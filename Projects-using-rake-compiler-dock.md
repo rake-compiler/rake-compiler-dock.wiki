@@ -6,13 +6,14 @@ It also serves to me (the rake-compiler-dock developer) to try not break the use
 
 Thank you!
 
-* [concurrent-ruby](https://github.com/ruby-concurrency/concurrent-ruby)
+* [concurrent-ruby-ext](https://github.com/ruby-concurrency/concurrent-ruby)
 * [ffi](https://github.com/ffi/ffi) (with libffi)
-* [fxruby](https://github.com/larskanis/fxruby) (with zlib, libpng, libjpeg, libtiff, libfox libfxscintilla)
+* [fxruby](https://github.com/larskanis/fxruby) (with zlib, libpng, libjpeg, libtiff, libfox and libfxscintilla)
 * [glu](https://github.com/larskanis/glu)
 * [glut](https://github.com/larskanis/glut) (with freeglut)
 * [libusb for ruby](https://github.com/larskanis/libusb) (with C-based libusb)
 * [opengl](https://github.com/larskanis/opengl)
+* [osmesa](https://github.com/larskanis/osmesa) (with LLVM and Mesa)
 * [pg](https://github.com/ged/ruby-pg) (with OpenSSL and PostgreSQL and with signed gems)
 * [pkcs11](https://github.com/larskanis/pkcs11)
 * [tiny_tds](https://github.com/rails-sqlserver/tiny_tds) (with OpenSSL and freetds)
