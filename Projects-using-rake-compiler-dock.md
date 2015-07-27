@@ -16,4 +16,4 @@ Thank you!
 * [osmesa](https://github.com/larskanis/osmesa) (with LLVM and Mesa)
 * [pg](https://github.com/ged/ruby-pg) (with OpenSSL and PostgreSQL and with signed gems)
 * [pkcs11](https://github.com/larskanis/pkcs11)
-* [tiny_tds](https://github.com/rails-sqlserver/tiny_tds) (with OpenSSL and freetds)
+* [tiny_tds](https://github.com/rails-sqlserver/tiny_tds) (with OpenSSL, libiconv and freetds)
