@@ -12,6 +12,7 @@ Thank you!
 * [glu](https://github.com/larskanis/glu)
 * [glut](https://github.com/larskanis/glut) (with freeglut)
 * [libusb for ruby](https://github.com/larskanis/libusb) (with C-based libusb)
+* [msgpack](https://github.com/msgpack/msgpack-ruby)
 * [mysql2](https://github.com/brianmario/mysql2)
 * [nokogiri](https://github.com/sparklemotion/nokogiri) (with zlib, libiconv, libxml and libxslt)
 * [opengl](https://github.com/larskanis/opengl)
