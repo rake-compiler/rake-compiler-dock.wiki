@@ -13,7 +13,7 @@ Thank you!
 * [glut](https://github.com/larskanis/glut) (with freeglut)
 * [libusb for ruby](https://github.com/larskanis/libusb) (with C-based libusb)
 * [mysql2](https://github.com/brianmario/mysql2)
-* [nokogiri](https://github.com/larskanis/nokogiri) (with zlib, libiconv, libxml and libxslt)
+* [nokogiri](https://github.com/sparklemotion/nokogiri) (with zlib, libiconv, libxml and libxslt)
 * [opengl](https://github.com/larskanis/opengl)
 * [osmesa](https://github.com/larskanis/osmesa) (with LLVM and Mesa)
 * [pg](https://github.com/ged/ruby-pg) (with OpenSSL and PostgreSQL and with signed gems)
