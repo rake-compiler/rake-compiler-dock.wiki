@@ -6,11 +6,13 @@ It also serves to me (the rake-compiler-dock developer) to try not break the use
 
 Thank you!
 
+* [amalgalite](https://github.com/copiousfreetime/amalgalite) (embeds SQLite in the extension)
 * [concurrent-ruby-ext](https://github.com/ruby-concurrency/concurrent-ruby)
 * [ffi](https://github.com/ffi/ffi) (with libffi)
 * [fxruby](https://github.com/larskanis/fxruby) (with zlib, libpng, libjpeg, libtiff, libfox and libfxscintilla)
 * [glu](https://github.com/larskanis/glu)
 * [glut](https://github.com/larskanis/glut) (with freeglut)
+* [hitimes](https://github.com/copiousfreetime/hitimes)
 * [libusb for ruby](https://github.com/larskanis/libusb) (with C-based libusb)
 * [msgpack](https://github.com/msgpack/msgpack-ruby)
 * [mysql2](https://github.com/brianmario/mysql2)
