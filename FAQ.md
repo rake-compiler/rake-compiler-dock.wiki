@@ -12,6 +12,8 @@ A: Copy certificate and key into the container through the current working direc
 #### Q: How can I use rake-compiler-dock behind a corporate firewall?
 A: rake-compiler-dock respects ftp_proxy, http_proxy and https_proxy variables, so that downloads in build scripts usually work. But make sure you're using IP addresses instead of host names, unless the proxy is publicly available to the internet. Use Google search in regards to the proxy configuration of docker or boot2docker (to download the image).
 
+# docker-machine related
+
 # boot2docker related
 
 #### Q: `docker version` complains about "certificate is valid for 127.0.0.1, 10.0.2.15, not 192.168.59.107"
