@@ -8,6 +8,7 @@ Thank you!
 
 * [amalgalite](https://github.com/copiousfreetime/amalgalite) (embeds SQLite in the extension)
 * [concurrent-ruby-ext](https://github.com/ruby-concurrency/concurrent-ruby)
+* [cool.io](https://github.com/tarcieri/cool.io)
 * [ffi](https://github.com/ffi/ffi) (with libffi)
 * [fxruby](https://github.com/larskanis/fxruby) (with zlib, libpng, libjpeg, libtiff, libfox and libfxscintilla)
 * [glu](https://github.com/larskanis/glu)
