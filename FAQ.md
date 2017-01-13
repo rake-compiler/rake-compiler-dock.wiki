@@ -30,3 +30,5 @@ A: rake-compiler-dock can only mount local drives - network drives can not be us
 
 
 # Docker related
+#### Q: I get the error `Could not locate Gemfile or .bundle/ directory rake aborted!`
+A: The project directory couldn't be mounted into the docker container or it is not accessible. This can be due to SELinux permission restrictions. See http://stackoverflow.com/questions/24288616/permission-denied-on-accessing-host-directory-in-docker
