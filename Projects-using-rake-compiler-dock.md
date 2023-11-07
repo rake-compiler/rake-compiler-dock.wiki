@@ -1,4 +1,4 @@
-The following list aims to include the gems that are using rake-compiler-dock to provide Windows binary packages.
+The following list aims to include the gems that are using rake-compiler-dock to provide native binary packages.
 
 Please include your project name and URL so people can peek at those and learn from different rake-compiler-dock usages and scenarios.
 
@@ -18,8 +18,7 @@ Thank you!
 * [libusb for ruby](https://github.com/larskanis/libusb) (with C-based libusb)
 * [msgpack](https://github.com/msgpack/msgpack-ruby)
 * [mysql2](https://github.com/brianmario/mysql2)
-* [nokogiri](https://github.com/sparklemotion/nokogiri) (with zlib, libiconv, libxml and libxslt)
-* [opengl](https://github.com/larskanis/opengl)
+* [nokogiri](https://github.com/sparklemotion/nokogiri) (with zlib, libiconv, libxml and libxslt for Windows, Linux and Macos)
 * [osmesa](https://github.com/larskanis/osmesa) (with LLVM and Mesa)
 * [pg](https://github.com/ged/ruby-pg) (with OpenSSL and PostgreSQL and with signed gems)
 * [pkcs11](https://github.com/larskanis/pkcs11)
