@@ -12,6 +12,17 @@ A: Copy certificate and key into the container through the current working direc
 #### Q: How can I use rake-compiler-dock behind a corporate firewall?
 A: rake-compiler-dock respects ftp_proxy, http_proxy and https_proxy variables, so that downloads in build scripts usually work. But make sure you're using IP addresses instead of host names, unless the proxy is publicly available to the internet. Use Google search in regards to the proxy configuration of docker or boot2docker (to download the image).
 
+#### How can I remove older image versions? They take a lot of disk space.
+
+Use this:
+```
+docker rmi `docker images --filter=reference="ghcr.io/rake-compiler/rake-compiler-dock-image:1.9.1-*" -q` -f
+```
+
+Or replace `1.9.1` with your version to be deleted or with `snapshot` for weekly development images.
+The images are downloaded again, as soon as the particular version of rake-compiler-dock is used.
+
+
 # docker-machine related
 
 # boot2docker related
