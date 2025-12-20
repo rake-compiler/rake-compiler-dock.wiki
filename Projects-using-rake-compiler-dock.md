@@ -14,6 +14,7 @@ Thank you!
 * [glu](https://github.com/larskanis/glu)
 * [glut](https://github.com/larskanis/glut) (with freeglut)
 * [rroonga](https://github.com/ranguba/rroonga)
+* [herb](https://github.com/marcoroth/herb)
 * [hitimes](https://github.com/copiousfreetime/hitimes)
 * [libusb for ruby](https://github.com/larskanis/libusb) (with C-based libusb)
 * [msgpack](https://github.com/msgpack/msgpack-ruby)
